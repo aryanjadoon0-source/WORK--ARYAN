@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aryan Fitness</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <style>
+    /*Css Reset*/
+    body {
+        color: white;
+      margin: 0px;
+      padding: 0px;
+      background: url("img.jpg");
+      
+    }
+    .left {
+        display: inline-block;
+        position: absolute;
+        left: 100px;
+        top: 100px;
+    }
+    .left img{
+        width: 200px;
+      filter: invert(100%);
+      
+    }
+    .left div{
+        text-align: center;
+        font-size: 70px;
+    }
+    .mid {
+    display: block;
+    width: 34%;
+    margin: 150px auto;
+    top: 120px;
+    }
+    .right {
+        position: absolute;
+        right: 34px;
+        top: 120px;
+        display: inline-block;
+  
+ }
+ .navbar{
+    display: inline-block;
+ }
+ .navbar li{
+    display: inline-block;
+    font-size: 77px;
+ }
+   .navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 34px 25px;
+   }
+   .navbar li a:hover, .li a.active{
+text-decoration: underline ;
+color: grey;
+   }
+   .btn{
+    margin: 0px 9px;
+    background-color: black;
+    color: white;
+    padding: 8px 24px;
+    font-size: 44px;
+    border: 2px solid grey;
+    border-radius: 20px;
+    cursor: pointer;
+   }
+   .btn:hover{
+    background-color: grey;
+   }
+   .container{
+    border: 2px solid white;
+   margin: 350px 200px;
+   padding: 140px;
+   width: 33%;
+   border-radius: 60px;
+   }
+   .form-group input{
+   text-align: center;
+   display: block;
+   width: 1500px;
+   padding: 20px;
+   border: 2px solid white;
+   margin: 25px auto;
+   border-radius: 44px;
+   font-size: 55px;
+   }
+   .container h1{
+    text-align: center;
+   font-size: 85px;
+   }
+   .container button{
+    display: block;
+    width: 55%;
+    margin: auto;
+   }
+  </style>
+  <body>
+    <header class="header">
+      <!--left box for logo-->
+      <div class="left">
+        <img src="logo.png" alt="">
+        <div>Aryan Fitness</div>
+      </div>
+      <!-- mid box for navbar-->
+  <header class="header">
+  <div class="left"></div>
+
+  <div class="mid">
+    <ul class="navbar">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Fitness Calculator</a></li>
+      <li><a href="#">Contact us</a></li>
+    </ul>
+  </div>
+
+  <div class="right">I am right</div>
+</header>
+
+      <!-- Right box for buttons-->
+      <div class="right">
+        <button class="btn">Call Us Now</button>
+        <button class="btn">Email Us</button>
+      </div>
+    </header>
+    <div class="container">
+      <h1>Join The Best Gym Of Supply now</h1>
+      <form action="noaction.php">
+        <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Name">
+        </div>
+            <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Age">
+        </div>
+            <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Gender">
+          </div>
+            <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Locality">
+        </div>
+              <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Email id">
+        </div>
+             <div class="form-group">
+            <input type="text" name="" placeholder="Enter your Phone Number">
+        </div>
+        <button class="btn">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
